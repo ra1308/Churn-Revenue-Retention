@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.duckdb
+models/
+data/raw/*.csv
+data/bronze/*.parquet
+data/silver/*.parquet
+data/gold/*.parquet
